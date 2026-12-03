@@ -5,7 +5,7 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>vi</string>
     <key>CFBundleDisplayName</key>
-    <string>MapNav</string>
+    <string>MapNav Pro</string>
     <key>CFBundleExecutable</key>
     <string>$(EXECUTABLE_NAME)</string>
     <key>CFBundleIdentifier</key>
@@ -17,18 +17,19 @@
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
-    <string>1.0</string>
+    <string>3.0</string>
     <key>CFBundleVersion</key>
-    <string>1</string>
+    <string>3</string>
     <key>UILaunchScreen</key>
     <dict/>
     <key>UIBackgroundModes</key>
     <array>
         <string>location</string>
+        <string>audio</string>
     </array>
     <key>NSLocationWhenInUseUsageDescription</key>
-    <string>Cần vị trí để dẫn đường trên bản đồ</string>
+    <string>C&#7847;n v&#7883; tr&#237; &#273;&#7875; d&#7851;n &#273;&#432;&#7901;ng, t&#237;nh t&#7889;c &#273;&#7897; v&#224; t&#236;m ti&#7879;n &#237;ch tr&#234;n b&#7843;n &#273;&#7891;</string>
     <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
-    <string>Cần vị trí chạy ngầm để báo khoảng cách rẽ khi tắt màn hình</string>
+    <string>C&#7847;n v&#7883; tr&#237; ch&#7841;y ng&#7847;m &#273;&#7875; b&#225;o kho&#7843;ng c&#225;ch r&#7869; li&#234;n t&#7909;c khi t&#7855;t m&#224;n h&#236;nh</string>
 </dict>
 </plist>
